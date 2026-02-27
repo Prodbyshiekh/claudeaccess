@@ -1,0 +1,8 @@
+version: '3.8'
+
+services:
+  crypto-bot:
+    build: .
+    volumes:
+      - .:/app
+    restart: unless-stopped
